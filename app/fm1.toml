@@ -1,0 +1,7 @@
+name = "OBXf"
+tagline = "6-Voice OB-Xf Virtual Analog Polysynth"
+description = "6-voice OB-Xf-inspired polyphonic synthesizer optimized for RemoteFM1 and AUv3."
+author = "Custom Studio Build"
+licence = "GPL-3.0-or-later"
+tags = ["synth", "poly", "analog", "oberheim"]
+ble = false
